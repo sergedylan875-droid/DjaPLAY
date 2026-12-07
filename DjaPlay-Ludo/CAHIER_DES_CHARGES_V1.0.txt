@@ -1,0 +1,801 @@
+DJAPLAY
+
+CAHIER DES CHARGES
+
+Plateforme hybride de jeux en ligne et de rencontres ludiques physiques
+
+Version 1.0 – Document de cadrage fonctionnel, technique, économique et réglementaire
+
+Côte d’Ivoire | 7 décembre 2026
+
+Document de travail – Les paramètres financiers et le modèle réglementaire restent soumis à validation.
+
+
+Document de travail – Version 1.0 – 7 décembre 2026
+
+DJAPLAY  |  CAHIER DES CHARGES FONCTIONNEL ET TECHNIQUE
+
+Fiche de suivi du document
+
+Élément
+
+Description
+
+Nom du projet
+
+DjaPlay
+
+Nature
+
+Application et plateforme de jeux hybrides : parties en ligne et parties physiques
+
+Version
+
+1.0 – Consolidation des choix exprimés et des points à valider
+
+Date
+
+7 décembre 2026
+
+Statut
+
+Cahier des charges de cadrage – non contractuel tant que les validations techniques, financières et juridiques ne sont pas achevées
+
+Public concerné
+
+Porteur du projet, équipe produit, développeurs, designers, prestataires de paiement et conseils juridiques
+
+Sommaire
+
+1. Présentation générale et vision
+
+2. Objectifs et périmètre
+
+3. Public cible et expérience utilisateur
+
+4. Fonctionnalités attendues
+
+5. Jeux et règles de fonctionnement
+
+6. Portefeuille, mises et paiements
+
+7. Modèle économique
+
+8. Sécurité, intégrité et prévention des fraudes
+
+9. Architecture technique indicative
+
+10. Identité sonore et culturelle
+
+11. Exigences non fonctionnelles
+
+12. Cadre juridique et réglementaire
+
+13. MVP, étapes et livrables
+
+14. Critères de recette
+
+15. Décisions restant à prendre
+
+
+Document de travail – Version 1.0 – 7 décembre 2026
+
+DJAPLAY  |  CAHIER DES CHARGES FONCTIONNEL ET TECHNIQUE
+
+1. Présentation générale et vision
+
+DjaPlay est un projet de plateforme de jeux qui vise à réunir deux expériences complémentaires : le jeu à distance, depuis un téléphone ou un ordinateur, et le jeu en présence, lorsque des participants se retrouvent physiquement. La plateforme doit apporter un cadre numérique commun pour organiser les parties, identifier les joueurs, suivre les résultats et, sous réserve de conformité juridique, gérer les mises et les gains.
+
+Le projet revendique une identité ivoirienne reconnaissable, notamment à travers des expressions locales, des voix ivoiriennes authentiques et une ambiance humoristique. L’humour doit rester convivial : les taquineries ne doivent pas devenir vulgaires, humiliantes, discriminatoires ou agressives.
+
+1.1 Proposition de valeur
+
+Permettre aux joueurs de se retrouver pour jouer en ligne ou organiser une partie physique.
+
+Centraliser l’organisation des matchs, les invitations, les résultats et l’historique.
+
+Créer une expérience ludique avec une identité sonore et culturelle ivoirienne.
+
+Prévoir un système de portefeuille et de paiement, uniquement après validation du cadre réglementaire et du prestataire autorisé.
+
+1.2 Principes directeurs
+
+Simplicité d’utilisation, y compris pour un utilisateur peu habitué aux applications de jeux.
+
+Transparence sur les règles, les frais, les mises, les résultats et les retraits.
+
+Sécurité des comptes et traçabilité des opérations.
+
+Aucune confiance accordée au seul résultat déclaré par le téléphone d’un joueur pour les parties en ligne.
+
+Aucune promesse de gains garantis ni incitation trompeuse.
+
+2. Objectifs et périmètre
+
+2.1 Objectif général
+
+Concevoir et lancer une plateforme de jeux hybride, accessible sur mobile et sur le web, avec un premier lancement centré sur le Ludo.
+
+2.2 Objectifs spécifiques
+
+Créer et gérer un compte joueur.
+
+Permettre de rechercher, créer ou rejoindre une partie en ligne.
+
+Permettre d’organiser une partie physique et d’enregistrer les participants et le résultat.
+
+Fournir un historique des parties et des transactions.
+
+Prévoir un portefeuille numérique connecté à des moyens de paiement autorisés.
+
+Mettre en place des mécanismes de confirmation des résultats et de gestion des contestations.
+
+Déployer progressivement d’autres jeux après validation du MVP.
+
+2.3 Périmètre initial
+
+Inclus dans le cadrage
+
+Hors périmètre initial / à étudier ultérieurement
+
+Application mobile et interface web
+
+Réseau social complet et messagerie avancée
+
+Ludo comme premier jeu
+
+Déploiement immédiat de tous les jeux envisagés
+
+Parties en ligne et organisation de parties physiques
+
+Tournois complexes et compétitions à grande échelle
+
+Profil, historique, invitations et résultats
+
+Fonctionnalités de streaming ou diffusion en direct
+
+Portefeuille et paiements sous réserve de conformité
+
+Conservation autonome des fonds par DjaPlay sans autorisation appropriée
+
+3. Public cible et expérience utilisateur
+
+La cible principale est constituée de personnes souhaitant jouer entre amis, en famille ou avec d’autres joueurs. L’application doit être pensée en priorité pour un usage mobile et une connexion parfois instable.
+
+3.1 Parcours utilisateur général
+
+L’utilisateur télécharge l’application ou ouvre la plateforme web.
+
+Il crée un compte et vérifie les informations requises selon le niveau de risque et les obligations applicables.
+
+Il choisit le mode de jeu : en ligne ou partie physique.
+
+Il sélectionne le jeu disponible, les paramètres et les participants.
+
+La partie est créée et les joueurs reçoivent les informations nécessaires.
+
+Le résultat est enregistré selon le mécanisme propre au mode de jeu.
+
+L’historique est mis à jour ; le traitement financier n’intervient que si le mode de jeu est légalement autorisé et que les conditions de paiement sont remplies.
+
+3.2 Écrans principaux
+
+Écran
+
+Fonctions attendues
+
+Accueil
+
+Accès aux jeux, parties en cours, invitations et portefeuille (si activé)
+
+Inscription / connexion
+
+Création de compte, connexion, récupération de compte et vérification
+
+Profil
+
+Pseudonyme, avatar, statistiques et préférences
+
+Catalogue des jeux
+
+Jeux disponibles, règles et modes de jeu
+
+Salle de jeu
+
+Participants, paramètres, statut et accès à la partie
+
+Partie physique
+
+Code ou QR de partie, confirmation des joueurs, saisie du résultat et contestation
+
+Portefeuille
+
+Solde disponible, solde réservé, dépôts, gains, retraits et historique
+
+Assistance
+
+FAQ, signalement d’un problème et suivi d’une contestation
+
+4. Fonctionnalités attendues
+
+4.1 Comptes et profils
+
+Inscription avec les données strictement nécessaires.
+
+Connexion sécurisée et récupération du compte.
+
+Pseudonyme et avatar ; les données publiques ne doivent pas révéler les informations sensibles.
+
+Historique des parties, statistiques et statut du compte.
+
+Possibilité de signaler un compte ou un comportement abusif.
+
+4.2 Gestion des parties en ligne
+
+Créer une partie, inviter des joueurs ou rejoindre une partie disponible.
+
+Afficher les règles, le nombre de joueurs, le statut et les paramètres avant le démarrage.
+
+Synchroniser les actions en temps réel.
+
+Gérer les déconnexions, reconnexions, abandons et délais d’inactivité.
+
+Enregistrer les événements utiles à l’audit et à la résolution des litiges.
+
+4.3 Gestion des parties physiques
+
+Créer une partie physique et générer un identifiant unique, un code ou un QR code.
+
+Faire rejoindre les participants et vérifier leur identité de compte.
+
+Enregistrer les paramètres de la partie et les joueurs présents.
+
+Permettre la déclaration du résultat par les participants.
+
+Exiger une confirmation croisée du résultat avant toute clôture définitive.
+
+En cas de désaccord, suspendre le règlement financier éventuel et ouvrir une contestation.
+
+Conserver les traces : horodatage, participants, confirmations, changements et décisions de modération.
+
+Limite importante : une double confirmation améliore la traçabilité, mais ne constitue pas une preuve absolue de la réalité du résultat. Une collusion entre joueurs, une erreur ou une fausse déclaration restent possibles. Le dispositif devra être testé et complété par des règles de preuve et de traitement des contestations.
+
+4.4 Historique et notifications
+
+Historique consultable des parties, résultats et opérations financières.
+
+Notifications d’invitation, de début de partie, de résultat, de retrait et de contestation.
+
+Possibilité de désactiver les sons et notifications non essentiels.
+
+5. Jeux et règles de fonctionnement
+
+5.1 Jeux envisagés
+
+Jeu
+
+Priorité
+
+Observation
+
+Ludo
+
+MVP – priorité 1
+
+Premier jeu à développer et tester
+
+Awalé
+
+Phase ultérieure
+
+À intégrer après stabilisation du MVP
+
+Billard
+
+Phase ultérieure
+
+Définir les règles et le mode de simulation
+
+Jeux de cartes
+
+Phase ultérieure
+
+Lister précisément les jeux et vérifier les règles applicables
+
+5.2 Ludo – exigences minimales
+
+Respect des règles de jeu retenues et affichage clair de celles-ci.
+
+Gestion des tours, dés, déplacements, captures, sorties de base et conditions de victoire.
+
+Vérification côté serveur des actions et du résultat de la partie.
+
+Journal technique des événements de jeu afin de détecter les incohérences.
+
+Gestion des interruptions et reconnexions sans altérer l’état de la partie.
+
+Les règles exactes du Ludo (nombre de joueurs, variantes, conditions de sortie et de victoire) devront être figées dans un document de règles avant le développement.
+
+6. Portefeuille, mises et paiements
+
+Le portefeuille est une composante envisagée du projet. Son activation est conditionnée à l’analyse juridique du modèle de jeu, à la contractualisation avec un prestataire de paiement habilité et à la validation des flux.
+
+6.1 Flux envisagé
+
+Le joueur alimente son compte par Mobile Money ou reçoit un transfert d’un autre portefeuille DjaPlay, si cette fonction est autorisée et retenue.
+
+Pour une partie éligible, la somme choisie est réservée avant le démarrage ; elle ne doit plus être affichée comme disponible.
+
+La partie se déroule en ligne ou physiquement, selon le mode autorisé.
+
+Le résultat est vérifié ou confirmé selon les règles du mode de jeu.
+
+Après clôture valide, le gain est crédité au portefeuille DjaPlay du gagnant, déduction faite de la commission applicable si elle est légalement permise.
+
+Le joueur peut demander un retrait vers Mobile Money, sous réserve des seuils, plafonds, contrôles et frais affichés.
+
+6.2 Moyens de paiement envisagés
+
+Opération
+
+Choix exprimé / statut
+
+Alimentation du portefeuille
+
+Mobile Money
+
+Transfert entre portefeuilles DjaPlay
+
+Évoqué comme moyen d’alimentation ; activation et conditions à confirmer
+
+Retrait
+
+Mobile Money uniquement
+
+Crédit du gagnant
+
+Portefeuille DjaPlay après validation du résultat
+
+6.3 Paramètres financiers proposés
+
+Paramètre
+
+Valeur de travail
+
+Statut
+
+Commission DjaPlay
+
+5 %
+
+Proposition à valider
+
+Assiette de commission
+
+Gain net du gagnant plutôt que totalité du pot
+
+Hypothèse de travail non encore définitivement choisie
+
+Mise minimale
+
+200 FCFA par joueur
+
+Proposition à valider
+
+Seuil minimal de retrait
+
+500 FCFA
+
+Proposition à valider
+
+Exemple indicatif, si deux joueurs misent chacun 5 000 FCFA : le pot est de 10 000 FCFA ; le gain net du gagnant est de 5 000 FCFA. Une commission de 5 % calculée sur ce gain net serait de 250 FCFA ; le gagnant recevrait alors 9 750 FCFA au total (sa mise initiale restituée plus son gain net diminué de la commission). Si la commission était calculée sur le pot, elle serait de 500 FCFA. L’assiette doit donc être explicitement décidée et affichée avant toute partie.
+
+6.4 Règles de sécurité financière
+
+Afficher la mise, le montant réservé, la commission éventuelle, le gain potentiel et les frais de retrait avant confirmation.
+
+Ne jamais débiter une mise sans consentement explicite.
+
+Séparer les soldes disponibles, réservés, en attente et bloqués.
+
+Prévoir des reçus et un historique horodaté pour chaque opération.
+
+Prévoir le traitement des parties annulées, interrompues, contestées ou abandonnées.
+
+Ne pas créditer un gagnant tant que le résultat n’est pas validé conformément aux règles.
+
+Prévoir des limites, contrôles antifraude et procédures de remboursement.
+
+Ne pas présenter le solde affiché dans l’application comme une garantie de disponibilité bancaire indépendante des conditions du prestataire.
+
+6.5 Viabilité économique à vérifier
+
+Avec une commission de 5 % appliquée au gain net, une mise de 200 FCFA par joueur dans une partie à deux produirait seulement 10 FCFA de commission brute si le gain net est de 200 FCFA. Ce montant doit être comparé aux coûts réels de paiement, de retrait, d’hébergement, de support, de fraude et de conformité. Il n’est donc pas possible de conclure à la rentabilité sans obtenir les tarifs commerciaux du prestataire de paiement et construire un modèle financier.
+
+7. Modèle économique
+
+Le modèle envisagé repose principalement sur une commission prélevée sur les gains des parties monétisées, sous réserve de légalité et de validation du modèle.
+
+Commission proposée : 5 %.
+
+Assiette envisagée : gain net du gagnant, à confirmer.
+
+Les frais du prestataire de paiement doivent être intégrés dans les calculs.
+
+Toute autre source de revenus (publicité, abonnement, partenariats) est hors décision à ce stade.
+
+Le modèle ne doit pas être considéré comme validé avant une simulation avec plusieurs scénarios de mises, volumes de parties, coûts de paiement et taux de contestation.
+
+8. Sécurité, intégrité et prévention des fraudes
+
+8.1 Sécurité des comptes
+
+Authentification robuste, protection contre les tentatives répétées et récupération sécurisée.
+
+Chiffrement des communications et protection des données sensibles.
+
+Gestion des sessions, déconnexion des appareils et journalisation des accès.
+
+8.2 Intégrité du jeu
+
+Le serveur est la source de vérité pour l’état des parties en ligne.
+
+Les résultats ne doivent pas être calculés uniquement sur le téléphone du joueur.
+
+Contrôle de cohérence des tours, dés, déplacements et conditions de victoire.
+
+Détection des comportements anormaux, comptes multiples et manipulations.
+
+8.3 Contestations
+
+Un joueur doit pouvoir contester un résultat dans un délai défini.
+
+Une contestation entraîne le gel du règlement concerné jusqu’à décision.
+
+Le système conserve les éléments de preuve disponibles et l’historique des validations.
+
+Une procédure humaine de traitement doit exister, avec délais, motifs de décision et voie de réexamen.
+
+8.4 Protection des utilisateurs
+
+Conditions d’utilisation et règles de jeu accessibles.
+
+Mécanisme de signalement et de suspension des comptes en cas d’abus.
+
+Limites de transaction et contrôles adaptés aux risques.
+
+Mesures de prévention du jeu excessif à définir si le modèle relève de la réglementation des jeux d’argent.
+
+Âge minimum et vérification d’âge à déterminer selon les textes et autorisations applicables.
+
+9. Architecture technique indicative
+
+Les technologies ci-dessous constituent une proposition de cadrage, et non une décision technique irréversible.
+
+Composant
+
+Technologie indicative
+
+Rôle
+
+Application mobile
+
+React Native / Expo
+
+Application Android et iOS
+
+Interface web
+
+Next.js
+
+Accès web et interface d’administration
+
+Backend / API
+
+Node.js
+
+Comptes, parties, règles, portefeuille et services
+
+Base de données
+
+PostgreSQL
+
+Données utilisateurs, parties, historiques et transactions
+
+Temps réel
+
+WebSockets
+
+Synchronisation des parties en ligne
+
+Hébergement
+
+Infrastructure cloud à sélectionner
+
+Disponibilité, sauvegardes et montée en charge
+
+Paiement
+
+Prestataire habilité à sélectionner
+
+Collecte, transfert et retrait selon les services autorisés
+
+9.1 Principes d’architecture
+
+Séparer les modules comptes, jeux, portefeuille, paiements, notifications et administration.
+
+Utiliser des journaux d’événements pour reconstituer les parties et opérations.
+
+Mettre en place des sauvegardes automatiques et des tests de restauration.
+
+Prévoir des environnements distincts de développement, test et production.
+
+Protéger les clés et secrets ; ne jamais les intégrer dans le code source public.
+
+9.2 Administration
+
+Tableau de bord des utilisateurs, parties, signalements et contestations.
+
+Consultation des opérations avec droits d’accès limités et traçabilité.
+
+Gestion des contenus audio, annonces et règles.
+
+Gestion des rôles administrateur, support et modérateur.
+
+10. Identité sonore et culturelle
+
+DjaPlay doit proposer une ambiance ivoirienne identifiable sans réduire la diversité des utilisateurs à des stéréotypes.
+
+10.1 Direction retenue
+
+Voix ivoiriennes authentiques enregistrées.
+
+Expressions locales et Nouchi, dans un registre humoristique.
+
+Taquineries sans vulgarité, insultes, humiliation ni propos discriminatoires.
+
+Sons courts déclenchés à des moments précis, par exemple lorsqu’un pion est capturé.
+
+10.2 Exemples d’intentions sonores
+
+Situation
+
+Exemple de réplique
+
+Capture d’un pion
+
+« Fouaaa, c’est faciiiiile ! »
+
+Action réussie
+
+« On a fait ça ! »
+
+Adversaire en difficulté
+
+« Yako mon vieux ! »
+
+Moment de tension ou retournement
+
+« C’est gâtééé ! »
+
+Les exemples sont des pistes créatives, pas une liste définitive. Chaque voix doit être enregistrée avec l’autorisation écrite de la personne concernée, précisant l’usage commercial, la durée, les supports et les modalités de rémunération éventuelle. L’utilisateur doit pouvoir couper les effets sonores.
+
+11. Exigences non fonctionnelles
+
+Domaine
+
+Exigence
+
+Performance
+
+Écrans essentiels réactifs et synchronisation adaptée aux parties en temps réel
+
+Disponibilité
+
+Surveillance, alertes et procédure de reprise après incident
+
+Compatibilité
+
+Priorité aux smartphones Android courants ; interface web adaptative
+
+Réseau
+
+Gestion des connexions instables et reprise de session
+
+Accessibilité
+
+Textes lisibles, boutons explicites et parcours simples
+
+Confidentialité
+
+Collecte limitée, information des utilisateurs et gestion des droits
+
+Maintenabilité
+
+Code documenté, tests automatisés et architecture modulaire
+
+Traçabilité
+
+Journaux d’événements et opérations horodatées
+
+12. Cadre juridique et réglementaire
+
+Cette partie constitue une alerte de cadrage et non un avis juridique définitif. Le projet touche potentiellement à deux domaines réglementés distincts : les jeux d’argent/de hasard et les services de paiement.
+
+12.1 Jeux avec mises
+
+La loi ivoirienne n°2020-480 du 27 mai 2020 relative au régime des jeux de hasard encadre l’exploitation des jeux de hasard. Les informations institutionnelles publiées par l’Autorité de régulation des jeux de hasard (ARJH) distinguent notamment les jeux relevant d’un régime de concession et ceux relevant d’une autorisation. La présence d’une mise financière et d’un élément de hasard, même accessoire, peut être déterminante dans la qualification.
+
+Le fait que le Ludo soit joué physiquement ou en ligne ne suffit pas, à lui seul, à établir son régime juridique. Le mécanisme précis (mise, hasard, détermination du gagnant, commission, rôle de la plateforme et modalités de paiement) doit être soumis à l’ARJH et, selon les indications reçues, à la LONACI et à un avocat ivoirien compétent.
+
+12.2 Services de paiement et portefeuille
+
+L’Instruction BCEAO n°001-01-2024 relative aux services de paiement dans l’UMOA encadre les prestataires et services de paiement. DjaPlay ne doit pas supposer qu’il peut recevoir, conserver, transférer ou rembourser des fonds pour le compte des utilisateurs sans vérifier le régime applicable. Le modèle doit être construit avec un prestataire dûment habilité et sur la base d’un contrat définissant les responsabilités, les flux, les contrôles, les réclamations et les frais.
+
+12.3 Conditions préalables à l’activation des mises
+
+Obtenir une analyse écrite de la qualification juridique des jeux et du rôle de DjaPlay.
+
+Demander une position formelle de l’autorité compétente sur le modèle envisagé.
+
+Identifier les concessions, autorisations ou partenariats requis avant toute exploitation.
+
+Sélectionner un prestataire de paiement habilité et confirmer par écrit les services qu’il peut fournir.
+
+Valider les obligations relatives à l’identification des clients, à la lutte contre le blanchiment, à la protection des données et à la protection des mineurs, selon le régime applicable.
+
+Faire valider les conditions générales, règles de jeu, politique de confidentialité et politique de remboursement.
+
+Par prudence, le développement et les tests du Ludo peuvent être envisagés en mode gratuit/sans mise réelle pendant que le modèle monétisé fait l’objet des validations nécessaires. Cette option ne dispense pas de vérifier les règles applicables à l’exploitation de jeux en ligne.
+
+13. MVP, étapes et livrables
+
+Phase
+
+Contenu
+
+Livrables attendus
+
+Phase 0 – Validation
+
+Qualification juridique, étude des paiements, règles détaillées du Ludo, maquettes
+
+Note juridique, parcours validés, maquettes et spécifications
+
+Phase 1 – MVP gratuit
+
+Comptes, profils, Ludo en ligne, parties privées, historique, administration minimale
+
+Application testable, API, base de données, documentation
+
+Phase 2 – Partie physique
+
+Création de salle, code/QR, participants, confirmation des résultats, contestations
+
+Module physique et protocole de validation
+
+Phase 3 – Paiement autorisé
+
+Intégration du prestataire, portefeuille, réservations, paiements et retraits
+
+Intégration certifiée/testée, rapprochement et procédures
+
+Phase 4 – Extension
+
+Awalé, billard, jeux de cartes et améliorations
+
+Nouveaux modules testés
+
+13.1 Livrables techniques
+
+Code source versionné et documentation d’installation.
+
+Maquettes UX/UI et guide d’identité visuelle/sonore.
+
+Schéma de base de données et documentation API.
+
+Plan de tests fonctionnels, sécurité et charge.
+
+Guide d’administration et guide de support.
+
+Procédure de sauvegarde, restauration et gestion des incidents.
+
+14. Critères de recette
+
+Fonction
+
+Critère d’acceptation
+
+Inscription
+
+Un utilisateur peut créer un compte, se connecter et récupérer l’accès selon le parcours prévu.
+
+Ludo en ligne
+
+Les tours et déplacements respectent les règles validées ; le serveur conserve l’état de référence.
+
+Déconnexion
+
+Un joueur peut reprendre une partie selon les règles de reconnexion définies.
+
+Partie physique
+
+Une partie possède un identifiant unique et les participants peuvent confirmer ou contester le résultat.
+
+Contestations
+
+Une contestation bloque le règlement éventuel jusqu’à décision documentée.
+
+Portefeuille
+
+Les soldes disponible/réservé/en attente sont distingués et chaque opération est traçable.
+
+Paiement
+
+Aucune opération réelle n’est activée avant validation du prestataire et du cadre légal.
+
+Audio
+
+Les sons sont courts, compréhensibles, désactivables et utilisés avec les droits nécessaires.
+
+Administration
+
+Les rôles sont séparés et les actions sensibles sont journalisées.
+
+15. Décisions restant à prendre
+
+Question / décision
+
+État actuel
+
+La commission de 5 % s’applique-t-elle au gain net ou au pot total ?
+
+Gain net envisagé, décision définitive requise
+
+Le portefeuille permet-il les transferts entre utilisateurs ?
+
+Évoqué comme moyen d’alimentation ; périmètre à confirmer
+
+Les utilisateurs peuvent-ils conserver un solde sans limite de durée ?
+
+À définir avec le prestataire et au regard du cadre juridique
+
+Quels plafonds de dépôt, de mise et de retrait ?
+
+À définir
+
+Quels délais et frais de retrait Mobile Money ?
+
+À négocier et afficher
+
+Quelle règle en cas d’égalité, abandon, déconnexion ou résultat contesté ?
+
+À formaliser par jeu et par mode
+
+Quel âge minimum et quelles vérifications d’identité ?
+
+À déterminer juridiquement
+
+Quel prestataire de paiement sera retenu ?
+
+Non sélectionné
+
+Quel est le régime exact applicable au Ludo avec mise en ligne et en présence ?
+
+À faire confirmer formellement
+
+Quels jeux de cartes seront proposés ?
+
+À préciser avant leur développement
+
+Annexe – Références réglementaires à examiner
+
+Côte d’Ivoire, loi n°2020-480 du 27 mai 2020 relative au régime des jeux de hasard.
+
+Décrets ivoiriens n°2023-945 et n°2023-946 relatifs respectivement aux jeux concédés et aux jeux soumis à autorisation, à vérifier dans leur version officielle.
+
+BCEAO, Instruction n°001-01-2024 relative aux services de paiement dans l’UMOA.
+
+Les références ci-dessus constituent une base de vérification. Avant toute mise en production avec argent réel, il faut consulter les textes officiels à jour, les autorités compétentes et un conseil juridique local.
+
+Document de travail – Version 1.0 – 7 décembre 2026

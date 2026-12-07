@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4efe3">
+  <title>DjaPlay — Ludo classique</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="DjaPlay, accueil"><span class="brand-mark">D</span><span>Dja<span>Play</span></span></a>
+      <div class="topbar-note">LE PLAISIR DU JEU, TOUT SIMPLEMENT</div>
+      <button class="quiet-button" id="new-game" type="button">Nouvelle partie</button>
+    </header>
+
+    <section class="game-layout" aria-label="Partie de Ludo">
+      <div class="board-column">
+        <div class="board-heading">
+          <div><p class="eyebrow">LUDO · 4 JOUEURS</p><h1>À toi de jouer.</h1></div>
+          <div class="board-meta"><span class="live-dot"></span> Partie locale</div>
+        </div>
+        <div class="board-frame">
+          <svg id="board" class="board" viewBox="0 0 600 600" role="img" aria-label="Plateau traditionnel de Ludo à quatre couleurs"></svg>
+        </div>
+        <p class="board-caption"><span class="star-key">★</span> Cases protégées · Il faut un 6 pour sortir un pion</p>
+      </div>
+
+      <aside class="game-panel">
+        <section class="turn-card" id="turn-card" aria-live="polite">
+          <div class="turn-card-top"><span class="eyebrow">À LA TABLE</span><span class="turn-number" id="turn-number">TOUR 1</span></div>
+          <div class="active-player"><span class="player-token" id="active-token"></span><div><strong id="active-name">Rouge</strong><span id="turn-hint">Lance le dé pour commencer.</span></div></div>
+          <div class="dice-row">
+            <button class="die" id="die" type="button" aria-label="Lancer le dé"><span id="die-face">–</span></button>
+            <button class="roll-button" id="roll" type="button">Lancer le dé <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="game-message" id="message" aria-live="polite">La partie peut commencer.</p>
+        </section>
+
+        <section class="players-section">
+          <div class="section-heading"><h2>Les joueurs</h2><span>4 pions chacun</span></div>
+          <div id="players" class="players-list"></div>
+        </section>
+
+        <section class="rules-card">
+          <h2>Règles de la partie</h2>
+          <ul>
+            <li>Un 6 est nécessaire pour sortir un pion.</li>
+            <li>Un 6 donne un lancer supplémentaire.</li>
+            <li>Atterris sur un adversaire pour le renvoyer à sa base.</li>
+            <li>Une case étoilée protège les pions.</li>
+            <li>Il faut le compte exact pour rejoindre le centre.</li>
+          </ul>
+          <button class="text-button" id="rules-toggle" type="button">Afficher toutes les règles</button>
+          <div class="rules-extra" id="rules-extra" hidden>Trois 6 consécutifs annulent le troisième lancer et passent le tour. Capturer un pion donne un lancer supplémentaire. La partie s’arrête lorsqu’un joueur a amené ses quatre pions au centre.</div>
+        </section>
+        <footer class="panel-footer">Un jeu DjaPlay <span>·</span> Bonne partie !</footer>
+      </aside>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
